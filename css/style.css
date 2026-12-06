@@ -1,0 +1,44 @@
+body {
+  margin: 0px;
+  padding: 0px;
+}
+.banner {
+  background-color: #74b9ff;
+  text-align: center;
+  padding: 100px 60px;
+  border: 5px solid gray;
+  border-radius: 4px;
+}
+.banner_heading {
+  color: white;
+  font-weight: 600px;
+  font-family: "Agrave Pro", cursive;
+}
+.banner_pera {
+  color:#48dbfb;
+  font-size: 18px;
+  font-family: "Marcellus", serif;
+}
+
+.banner_button{
+    border: 3px solid #00BCD4;
+    border-radius: 15px;
+    background-color: #2196F3;
+    padding: 7px 12px;
+    font-size: 20px;
+    color: #00ffff;
+}
+.banner_two{
+  background-image:url(../img/laybari.jpg);
+  background-repeat: no-repeat;
+  background-color: #000000bf;
+  background-blend-mode: multiply;
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  text-align: center;
+  color: white;
+  padding: 100px;
+  margin: 76px 130px;
+  border-radius: 14px;
+}
